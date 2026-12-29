@@ -51,16 +51,12 @@ export const About = () => {
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
                 I'm a Computer Vision Engineer specialized in real-time sports
-                analytics and multi-object tracking. I build TactiVision, an
-                independent R&amp;D project exploring how tactical and broadcast video become
-                structured tactical data using TensorRT, CUDA Streams,
-                homography, pose estimation, OCR, and re-identification.
+                analytics and multi-object tracking. My independent project,
+                TactiVision, helps analysts review how teams move, pass and
+                create space during a match.
               </p>
               <p>
-                I work extensively with object detection (YOLO11/YOLO26),
-                multi-object tracking (ByteTrack, OC-SORT, DeepSORT, OSNet ReID), pose
-                estimation, and temporal action recognition — deployed as
-                TensorRT FP16 engines for real-time inference. Previously, I
+                I work on real-time video analysis and GPU performance. Previously, I
                 contributed to football video analytics at SportScore and calibrated
                 spatial tracking at Priori Sports. My international consulting
                 work also includes SkillCorner tracking-data analysis,

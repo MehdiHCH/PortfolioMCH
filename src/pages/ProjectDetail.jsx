@@ -4,9 +4,7 @@ import { ArrowLeft, ExternalLink, Github, Users } from "lucide-react";
 import { FaYoutube } from "react-icons/fa";
 import { getProjectBySlug } from "@/data/projectsData";
 import { DemosSection } from "@/components/DemosSection";
-import { TactiVisionPipeline } from "@/components/TactiVisionPipeline";
 import { TactiVisionProjectStory } from "@/components/TactiVisionProjectStory";
-import { TactiVisionWorkflow } from "@/components/TactiVisionWorkflow";
 
 // Overview section: handles both old string format and new object format
 const OverviewSection = ({ overview }) => {
@@ -22,26 +20,10 @@ const OverviewSection = ({ overview }) => {
     );
   }
 
-  // New format: overview can include architecture media, a live pipeline, and contributions.
+  // New format: overview can include architecture media and contributions.
   return (
     <section className="space-y-8">
       <h2 className="text-3xl font-bold">Overview</h2>
-
-      {overview.animatedPipeline && (
-        <div className="space-y-4">
-          <div className="space-y-2">
-            <h3 className="text-lg font-semibold text-primary uppercase tracking-wider">
-              {overview.animatedPipeline.title}
-            </h3>
-            {overview.animatedPipeline.description && (
-              <p className="max-w-3xl text-sm leading-relaxed text-muted-foreground">
-                {overview.animatedPipeline.description}
-              </p>
-            )}
-          </div>
-          <TactiVisionPipeline />
-        </div>
-      )}
 
       {/* System Architecture Image */}
       {overview.architectureImage && (
@@ -232,10 +214,6 @@ export const ProjectDetail = () => {
             )}
           </div>
         </div>
-
-        {project.workflow && (
-          <TactiVisionWorkflow workflow={project.workflow} />
-        )}
 
         {isTactiVision ? (
           <TactiVisionProjectStory project={project} />
@@ -492,19 +470,21 @@ export const ProjectDetail = () => {
 
           {/* Sidebar */}
           <div className="lg:col-span-1 space-y-6">
-            <div className="glass p-6 rounded-2xl space-y-4">
-              <h3 className="text-xl font-bold">Tech Stack</h3>
-              <div className="flex flex-wrap gap-2">
-                {project.techStack.map((tech, idx) => (
-                  <span
-                    key={idx}
-                    className="px-3 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-medium border border-primary/30"
-                  >
-                    {tech}
-                  </span>
-                ))}
+            {project.techStack?.length > 0 && (
+              <div className="glass p-6 rounded-2xl space-y-4">
+                <h3 className="text-xl font-bold">Tech Stack</h3>
+                <div className="flex flex-wrap gap-2">
+                  {project.techStack.map((tech, idx) => (
+                    <span
+                      key={idx}
+                      className="px-3 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-medium border border-primary/30"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
               </div>
-            </div>
+            )}
 
             {project.tags && (
               <div className="glass p-6 rounded-2xl space-y-4 border border-border/50">

@@ -26,7 +26,7 @@ const experiences = [
     description:
       "Selected international Computer Vision & Sports AI engagements across Australia, New Zealand, and Croatia:",
     descriptionItems: [
-      "SolveXI / Goran Mandic — Integrated SkillCorner tracking, events, and phase-of-play data into a tactical analysis pipeline, producing coach-readable insights on team shape, width/depth, possession structure, passing options, pressing behaviour, and cross-match patterns.",
+      "SolveXI / Goran Mandic — Delivered match reports and comparisons covering team shape, passing options and pressing patterns for coaching staff.",
       "TechnologyOne / Eugene Luongo — Evaluated football footage quality, detection/tracking feasibility, and camera calibration requirements; provided technical guidance on Computer Vision architecture, model adaptation, VEO-camera workflows, and reliable homography/pitch-mapping.",
       "Technical Advisory Engagements — Supported clients with Computer Vision system design, feasibility assessment, model selection, deployment strategy, and development planning.",
       "Worked across player/ball detection and tracking, homography, pitch-coordinate reconstruction, tactical analytics, model adaptation, and performance benchmarking.",
@@ -67,15 +67,15 @@ const experiences = [
     role: "Independent R&D Project",
     organization: "TactiVision",
     organizationDetails:
-      "Football Video Analysis Pipeline · Morocco",
+      "Football Video Analysis · Morocco",
     countries: ["ma"],
     organizationLogo: "assets/img/companies/tactivision-logo.png",
     organizationColor: "text-emerald-400",
     organizationLogoClass: "border-lime-400/50",
     organizationLogoSizeClass: "h-16 w-28 sm:w-36",
     description:
-      "Developing an independent football video analytics R&D pipeline combining player, goalkeeper, referee, and ball detection; field keypoints and homography; pose estimation; jersey OCR; and player ReID. Engineering work includes parallel TensorRT inference, CUDA Streams, and structured video/JSON/CSV outputs. Research priorities include identity recovery after long occlusions, stable calibration during camera motion, ball tracking, and longer-sequence reliability. Evaluation is ongoing on selected tactical and broadcast match sequences.",
-    technologies: ["TensorRT", "ONNX", "CUDA Streams", "Ultralytics YOLO", "ByteTrack", "OSNet", "OpenCV", "PyTorch"],
+      "I build TactiVision to help coaches review football matches. Analysts can follow a move on video, see where a team found space and share a passing map or match report with the coaching staff.",
+    technologies: ["Computer Vision", "Football Analytics", "Data Visualization"],
     current: true,
   },
   {

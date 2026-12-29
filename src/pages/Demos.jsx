@@ -52,8 +52,7 @@ export const Demos = () => {
             </span>
           </h1>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            Discover the complete AI pipeline demonstrations for all my projects.
-            Filter by category and click to see full project details!
+            Choose a category and select a video to see the project in action.
           </p>
         </div>
 
