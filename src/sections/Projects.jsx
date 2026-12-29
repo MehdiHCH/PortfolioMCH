@@ -1,4 +1,4 @@
-import { ArrowUpRight, Github } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { projectsData } from "@/data/projectsData";
 import ProjectsConstellation from "@/components/ProjectsConstellation";
@@ -121,19 +121,6 @@ export const Projects = () => {
                     <span className="h-2 w-2 rounded-full bg-primary shadow-sm shadow-primary" />
                     Moving preview
                   </div>
-                )}
-
-                {project.github && (
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`View ${project.title} on GitHub`}
-                    title="View on GitHub"
-                    className="glass absolute right-4 top-4 z-20 rounded-full p-3 transition-all hover:bg-primary hover:text-primary-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                  >
-                    <Github className="h-5 w-5" />
-                  </a>
                 )}
 
                 {/* Content */}

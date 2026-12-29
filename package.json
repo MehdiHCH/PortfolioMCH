@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "npm run check:public && vite build",
+    "check:public": "node scripts/check-public-projects.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",

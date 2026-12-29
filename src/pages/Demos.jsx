@@ -92,7 +92,7 @@ export const Demos = () => {
                     className="w-full h-full"
                     style={{ objectFit: "contain" }}
                   >
-                    <source src={demo.video} type="video/mp4" />
+                    <source src={`${import.meta.env.BASE_URL}${demo.video}`} type="video/mp4" />
                     Your browser does not support the video tag.
                   </video>
                 ) : (
@@ -101,7 +101,7 @@ export const Demos = () => {
                     <div
                       className="w-full h-full bg-gradient-to-br from-primary/30 to-secondary/30 flex items-center justify-center"
                       style={{
-                        backgroundImage: `url('${demo.projectImage}')`,
+                        backgroundImage: `url('${import.meta.env.BASE_URL}${demo.projectImage}')`,
                         backgroundPosition: "center",
                         backgroundSize: "cover",
                       }}

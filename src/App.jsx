@@ -15,9 +15,9 @@ import { Experience } from "@/sections/Experience";
 import { Testimonials } from "@/sections/Testimonials";
 import { Contact } from "@/sections/Contact";
 import { Footer } from "./layout/Footer";
-import { ProjectDetail } from "@/pages/ProjectDetail";
+import { ProjectDetail } from "@/pages/PublicProjectDetail";
 import { Demos } from "@/pages/Demos";
-import { FutsalAnalysisDemos } from "@/pages/FutsalAnalysisDemos";
+import { FutsalAnalysisDemos } from "@/pages/PublicFutsalDemos";
 import ConstellationGrid from "@/components/ui/constellation-grid";
 
 function RouteScrollReset() {

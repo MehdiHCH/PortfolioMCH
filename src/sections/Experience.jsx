@@ -89,8 +89,8 @@ const experiences = [
     organizationColor: "text-emerald-400 hover:text-emerald-300",
     organizationLogoClass: "border-emerald-400/50",
     description:
-      "Continued after the internship to restructure and optimize the inference pipeline. Separated model loading, pre/post-processing, and inference into independent stages to remove serial bottlenecks. Reduced processing time by 46.7% on the measured test sequence through CUDA Streams, TensorRT FP16, batched ReID, and asynchronous processing.",
-    technologies: ["TensorRT FP16", "CUDA Streams", "ONNX", "PyTorch", "Python", "Batch ReID"],
+      "Continued after the internship to improve processing performance and reliability. Reduced processing time by 46.7% on the measured test sequence and supported more efficient match analysis.",
+    technologies: ["GPU Inference", "ONNX", "PyTorch", "Python", "Performance Optimization"],
     current: false,
   },
   {
@@ -104,7 +104,7 @@ const experiences = [
     organizationColor: "text-emerald-400 hover:text-emerald-300",
     organizationLogoClass: "border-emerald-400/50",
     description:
-      "Built a YOLO11 frame classifier achieving 99.95% accuracy for main-view vs. other-view filtering. Developed player/ball detection, tracking, OSNet ReID, team assignment, jersey OCR, pose estimation, and pitch mapping. Implemented action detection for passes, shots, dribbles, interceptions, and goals. Delivered heatmaps, pass maps, JSON/CSV outputs, and match statistics, while helping coordinate implementation and code consistency across the intern team.",
+      "Contributed to football video analysis, player and ball tracking, and match event review. Achieved 99.95% accuracy in the frame-classification evaluation and delivered heatmaps, passing maps, match statistics and annotated video. Helped coordinate implementation and code consistency across the intern team.",
     technologies: ["Python", "PyTorch", "TensorFlow", "OpenCV", "CUDA", "TensorRT", "Docker", "FastAPI"],
     current: false,
   },
@@ -120,8 +120,8 @@ const experiences = [
     organizationColor: "text-blue-400 hover:text-blue-300",
     organizationLogoClass: "border-blue-400/50",
     description:
-      "Designed reproducible ML pipelines on a 40GB dataset (2024 Futsal World Cup, 7 matches), conducting controlled experiments with benchmarking and ablation studies. Achieved 0.93 recall using RegNet-Y + Bi-GRU through hyperparameter tuning and architecture exploration.",
-    technologies: ["Python", "PyTorch", "RegNet-Y", "ResNet-50", "Bi-GRU", "OpenCV", "NumPy", "Pandas"],
+      "Researched sports video analysis and evaluated event recognition on futsal match footage. Achieved 0.93 recall in the reported evaluation through systematic experimentation and performance benchmarking.",
+    technologies: ["Python", "PyTorch", "Computer Vision", "Video Analysis", "OpenCV", "NumPy", "Pandas"],
     current: false,
   },
   {
@@ -136,7 +136,7 @@ const experiences = [
     organizationColor: "text-blue-400 hover:text-blue-300",
     organizationLogoClass: "border-blue-400/50",
     description:
-      "Specialized in Machine Learning, Deep Learning, Computer Vision, NLP, and Generative AI. Key projects: Autonomous Driving with ROS2 & TD3 deep reinforcement learning, hybrid CRNN OCR for handwritten Tifinagh, Diabetic Retinopathy Detection.",
+      "Specialized in Machine Learning, Deep Learning, Computer Vision, NLP, and Generative AI. Key projects: autonomous navigation, handwritten Tifinagh recognition, and retinal image analysis.",
     technologies: ["ML/DL", "Computer Vision", "NLP", "ROS2", "PyTorch"],
     current: false,
   },
